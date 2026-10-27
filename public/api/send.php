@@ -8,7 +8,7 @@
  * 3. Sends the client a thank-you confirmation (Reply-To: the firm).
  * Responds with {"ok": true} or {"ok": false, "error": "..."}; the browser then opens /thank-you.
  *
- * SMTP credentials come from api/.env (see .env.example).
+ * SMTP credentials come from .env (see lib/env.php for where it is looked up, and .env.example).
  */
 
 use PHPMailer\PHPMailer\Exception as MailException;
@@ -34,13 +34,13 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     respond(405, ['ok' => false, 'error' => 'Method not allowed.']);
 }
 
-$config = load_env(__DIR__ . '/.env');
+$config = load_mail_config(__DIR__);
 $debug = strtolower($config['APP_DEBUG'] ?? 'false') === 'true';
 
 foreach (['SMTP_HOST', 'SMTP_USER', 'SMTP_PASS', 'MAIL_FROM', 'ADMIN_EMAIL'] as $key) {
     if (empty($config[$key])) {
-        error_log("Consultation form: missing $key in api/.env");
-        respond(500, ['ok' => false, 'error' => $debug ? "Mail is not configured: $key is empty in api/.env." : 'The form is temporarily unavailable. Please contact us on WhatsApp.']);
+        error_log("Consultation form: missing $key in .env");
+        respond(503, ['ok' => false, 'error' => $debug ? "Mail is not configured: $key is empty in .env." : 'The form is temporarily unavailable. Please contact us on WhatsApp.']);
     }
 }
 

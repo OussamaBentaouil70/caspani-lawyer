@@ -28,3 +28,39 @@ function load_env(string $path): array
     }
     return $values;
 }
+
+/**
+ * Mail settings for send.php. The first .env found is used, in this order:
+ *   1. one level above the web root (on Hostinger: next to public_html — the safest place)
+ *   2. the web root (public_html/.env)
+ *   3. this api folder (api/.env)
+ * Both naming styles are accepted: SMTP_HOST/SMTP_USER/SMTP_PASS/SMTP_SECURE/MAIL_FROM
+ * and MAIL_HOST/MAIL_USERNAME/MAIL_PASSWORD/MAIL_ENCRYPTION/MAIL_FROM_ADDRESS.
+ */
+function load_mail_config(string $apiDir): array
+{
+    $config = [];
+    foreach ([dirname($apiDir, 2) . '/.env', dirname($apiDir) . '/.env', $apiDir . '/.env'] as $candidate) {
+        if (is_file($candidate)) {
+            $config = load_env($candidate);
+            break;
+        }
+    }
+    $aliases = [
+        'SMTP_HOST' => 'MAIL_HOST',
+        'SMTP_PORT' => 'MAIL_PORT',
+        'SMTP_SECURE' => 'MAIL_ENCRYPTION',
+        'SMTP_USER' => 'MAIL_USERNAME',
+        'SMTP_PASS' => 'MAIL_PASSWORD',
+        'MAIL_FROM' => 'MAIL_FROM_ADDRESS',
+    ];
+    foreach ($aliases as $name => $alias) {
+        if (($config[$name] ?? '') === '' && ($config[$alias] ?? '') !== '') {
+            $config[$name] = $config[$alias];
+        }
+    }
+    if (($config['MAIL_FROM'] ?? '') === '' && ($config['SMTP_USER'] ?? '') !== '') {
+        $config['MAIL_FROM'] = $config['SMTP_USER'];
+    }
+    return $config;
+}

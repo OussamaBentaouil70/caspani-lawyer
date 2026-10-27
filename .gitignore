@@ -8,3 +8,5 @@ coverage/
 !.env.example
 /docs
 *.md
+# Hostinger upload package (contains .env with the mail password)
+/deploy
