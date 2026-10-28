@@ -37,3 +37,38 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #c5a059;
 }
+
+/* WhatsApp number field (react-phone-number-input): one box with the flag picker and the number */
+.caspani-phone {
+  --PhoneInput-color--focus: #775a19;
+  --PhoneInputCountryFlag-height: 1.05em;
+  --PhoneInputCountryFlag-borderColor: rgba(0, 0, 0, 0.15);
+  --PhoneInputCountrySelectArrow-opacity: 0.6;
+  --PhoneInputCountrySelect-marginRight: 0.6em;
+  background: #f3f3f5;
+  border: 1px solid #c5c6ce;
+  border-radius: 0.5rem;
+  padding: 0 0.75rem;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+.caspani-phone:focus-within {
+  border-color: #775a19;
+  background: #fff;
+}
+.caspani-phone .PhoneInputCountry {
+  padding-right: 0.6rem;
+  margin-right: 0.6rem;
+  border-right: 1px solid #c5c6ce;
+}
+.caspani-phone .PhoneInputInput {
+  background: transparent;
+  border: 0;
+  outline: none;
+  padding: 0.625rem 0;
+  font-size: 0.875rem;
+  color: #1a1c1d;
+  min-width: 0;
+}
+.caspani-phone .PhoneInputInput::placeholder {
+  color: #75777e;
+}

@@ -66,7 +66,7 @@ export const FamilyReunionVisaPage: React.FC<FamilyReunionVisaPageProps> = ({ on
     const text = encodeURIComponent(
       `Hello Caspani Lawyers, my name is ${heroForm.fullName || 'Client'}. I am inquiring about the Brazil Family Reunion Visa (VITEM XI).\nFamily Relationship: ${heroForm.familyRelationship}\nCurrent Residence: ${heroForm.countryResidence}\nPhone: ${heroForm.countryCode} ${heroForm.phone}\nEmail: ${heroForm.email}\nDetails: ${heroForm.message}`
     );
-    window.open(`https://wa.me/5541998247700?text=${text}`, '_blank');
+    window.open(`https://wa.me/5544991065886?text=${text}`, '_blank');
   };
 
   const faqs = [

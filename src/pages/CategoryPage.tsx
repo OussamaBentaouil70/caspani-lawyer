@@ -28,7 +28,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ category, onNavigate
       </div>
 
       {/* Hero Section with Embedded Reservation Form */}
-      <section className="relative w-full bg-[#0f1e36] text-white py-14 lg:py-18 overflow-hidden">
+      <section id="hero" className="relative w-full bg-[#0f1e36] text-white py-14 lg:py-18 overflow-hidden">
         <div className="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-[#775a19]/20 blur-3xl pointer-events-none"></div>
         <div className="absolute bottom-0 right-1/4 w-[450px] h-[450px] rounded-full bg-[#e9c176]/10 blur-[100px] pointer-events-none"></div>
 
@@ -61,7 +61,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ category, onNavigate
                   <span>Book Practice Consultation</span>
                 </a>
                 <a
-                  href={`https://wa.me/5541998247700?text=${encodeURIComponent(
+                  href={`https://wa.me/5544991065886?text=${encodeURIComponent(
                     `Hello Caspani Lawyers, I would like legal advice regarding ${category.title} in Brazil.`
                   )}`}
                   target="_blank"
@@ -110,7 +110,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ category, onNavigate
       </section>
 
       {/* Subpages Grid Section */}
-      <section className="w-full py-16 lg:py-24 bg-[#f9f9fb] border-b border-[#e2e2e4]">
+      <section id="services" className="w-full py-16 lg:py-24 bg-[#f9f9fb] border-b border-[#e2e2e4]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <div className="inline-flex items-center gap-2 mb-2">
@@ -177,7 +177,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ category, onNavigate
       </section>
 
       {/* Second Reservation Form (Before Footer) */}
-      <section className="w-full bg-[#edeef0] py-16 lg:py-20 border-t border-[#e2e2e4]">
+      <section id="consultation" className="w-full bg-[#edeef0] py-16 lg:py-20 border-t border-[#e2e2e4]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <div className="inline-flex items-center gap-2 mb-2">

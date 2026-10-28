@@ -64,22 +64,22 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <div className="flex flex-col gap-2.5 text-xs text-[#44474d] mb-6">
               <p className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-[#775a19] shrink-0 mt-0.5" />
-                <span>Curitiba, Paraná, Brazil</span>
+                <span>Cianorte, Paraná, Brazil</span>
               </p>
               <p className="flex items-center gap-2">
                 <WhatsAppIcon className="w-[18px] h-[18px] text-[#775a19]" />
                 <a
-                  href="https://wa.me/5541998247700"
+                  href="https://wa.me/5544991065886"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-[#775a19] font-medium transition-colors"
                 >
-                  WhatsApp Direct: +55 (41) 99824-7700
+                  WhatsApp Direct: +55 (44) 99106-5886
                 </a>
               </p>
               <p className="flex items-center gap-2">
                 <Clock className="w-4 h-4 text-[#775a19] shrink-0" />
-                <span>Mon – Fri, 09:00 – 18:00 (BRT / UTC-3)</span>
+                <span>Available 24/24 • 7/7</span>
               </p>
             </div>
 

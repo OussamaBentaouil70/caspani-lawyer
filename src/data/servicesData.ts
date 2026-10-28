@@ -1521,3 +1521,22 @@ export function findSubpageBySlugs(categorySlug: string, subpageSlug: string): {
   if (!subpage) return undefined;
   return { category, subpage };
 }
+
+/** Category order used by the Services menu and the consultation form */
+export const MENU_CATEGORY_SLUGS = [
+  'real-estate',
+  'estate-planning',
+  'inheritance-probates',
+  'banking-money',
+  'recognition',
+  'litigation',
+  'debt-collection',
+  'brazil-immigration',
+  'brazilian-citizenship',
+  'paraguay-immigration',
+  'others'
+];
+
+export const MENU_CATEGORIES: ServiceCategory[] = MENU_CATEGORY_SLUGS
+  .map((slug) => SERVICES_DATA.find((c) => c.slug === slug))
+  .filter((c): c is ServiceCategory => Boolean(c));

@@ -67,7 +67,7 @@ export const BusinessInvestorVisaPage: React.FC<BusinessInvestorVisaPageProps> =
     const text = encodeURIComponent(
       `Hello Caspani Lawyers, my name is ${heroForm.fullName || 'Client'}. I am inquiring about the Brazil Business Investor Visa (RN 36).\nInvestment Budget: ${heroForm.investmentBudget}\nResidence Country: ${heroForm.countryResidence}\nPhone: ${heroForm.countryCode} ${heroForm.phone}\nEmail: ${heroForm.email}\nProject Brief: ${heroForm.message}`
     );
-    window.open(`https://wa.me/5541998247700?text=${text}`, '_blank');
+    window.open(`https://wa.me/5544991065886?text=${text}`, '_blank');
   };
 
   const faqs = [

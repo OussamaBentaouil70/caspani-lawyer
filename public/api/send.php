@@ -68,6 +68,7 @@ function clean_text($value, int $max): string
 
 // Hidden field that people never see; bots fill it in. Pretend success so they do not retry.
 if (clean_line($input['website'] ?? '', 200) !== '') {
+    error_log('Consultation form: spam trap filled, nothing sent (from ' . clean_line($input['email'] ?? '', 180) . ')');
     respond(200, ['ok' => true]);
 }
 

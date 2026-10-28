@@ -10,7 +10,7 @@ interface ContentPageProps {
   onNavigate: (route: string) => void;
 }
 
-const WHATSAPP_URL = 'https://wa.me/5541998247700';
+const WHATSAPP_URL = 'https://wa.me/5544991065886';
 /** Shared background for every hero that carries the consultation form */
 const HERO_IMAGE = '/images/hero-rio.jpg';
 
@@ -46,7 +46,12 @@ const OVERVIEW_IMAGES: [RegExp, [string, string][]][] = [
   [/business-law|tax/, [['/images/services-desk.jpg', 'Law books and globe in a law office'], ['/images/legal-services.jpg', 'Scales of justice']]]
 ];
 
-const routeOffset = (route: string) => [...route].reduce((sum, ch) => sum + ch.charCodeAt(0), 0) % SECTION_IMAGES.length;
+/** Pages whose Overview photo was chosen by the client */
+const OVERVIEW_IMAGE_BY_ROUTE: Record<string, [string, string]> = {
+  'services/paraguay/immigration-lawyer': ['/images/paraguay-immigration.jpg', 'Paraguay']
+};
+
+const routeOffset =(route: string) => [...route].reduce((sum, ch) => sum + ch.charCodeAt(0), 0) % SECTION_IMAGES.length;
 
 /** Photo with an offset navy block behind it — the one repeated signature element of the content sections */
 const PhotoFrame: React.FC<{ src: string; alt: string; side?: 'left' | 'right'; className?: string }> = ({
@@ -136,6 +141,8 @@ const Paragraphs: React.FC<{ blocks: (string | string[])[]; dark?: boolean }> = 
 
 /** A practice-area photo for the Overview that the page's opening sections do not already show */
 const pickOverviewImage = (content: PageContent): [string, string] => {
+  const chosen = OVERVIEW_IMAGE_BY_ROUTE[content.route];
+  if (chosen) return chosen;
   const set = OVERVIEW_IMAGES.find(([re]) => re.test(content.route))?.[1] ?? SECTION_IMAGES;
   const nearby = new Set(content.sections.slice(0, 3).map((s) => s.image));
   const fresh = set.filter(([src]) => !nearby.has(src));
@@ -891,7 +898,7 @@ export const ContentPage: React.FC<ContentPageProps> = ({ content, onNavigate })
   return (
     <div className="w-full flex flex-col bg-[#f9f9fb]">
       {/* HERO — intake form on the right */}
-      <section className="relative w-full bg-[#0f1e36] text-white py-12 lg:py-20 overflow-hidden">
+      <section id="hero" className="relative w-full bg-[#0f1e36] text-white py-12 lg:py-20 overflow-hidden">
         <img
           src={HERO_IMAGE}
           alt=""
@@ -958,6 +965,7 @@ export const ContentPage: React.FC<ContentPageProps> = ({ content, onNavigate })
                   title="Request Your Consultation"
                   subtitle="Tell us about your situation and our office will contact you with the next steps."
                   presetService={content.formService}
+                  presetRoute={content.route}
                   extraField={content.formExtra}
                   compact
                 />
@@ -1068,6 +1076,7 @@ export const ContentPage: React.FC<ContentPageProps> = ({ content, onNavigate })
                 id="bottom-intake"
                 title="Schedule Your Legal Consultation"
                 presetService={content.formService}
+                presetRoute={content.route}
                 extraField={content.formExtra}
               />
             </div>

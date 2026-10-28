@@ -65,7 +65,7 @@ export const ServicesIndexPage: React.FC<ServicesIndexPageProps> = ({ onNavigate
     const text = encodeURIComponent(
       `Hello Caspani Lawyers, my name is ${heroForm.fullName || 'Client'}. I am contacting you regarding Legal Services in Brazil.\nPhone: ${heroForm.countryCode} ${heroForm.phone}\nEmail: ${heroForm.email}\nDetails: ${heroForm.message}`
     );
-    window.open(`https://wa.me/5541998247700?text=${text}`, '_blank');
+    window.open(`https://wa.me/5544991065886?text=${text}`, '_blank');
   };
 
   // The 11 Legal Services defined in the prompt
@@ -176,7 +176,7 @@ export const ServicesIndexPage: React.FC<ServicesIndexPageProps> = ({ onNavigate
       {/* ========================================================
           HERO SECTION: MATCHING IMAGE.PNG WITH CINEMATIC RIO BACKDROP
           ======================================================== */}
-      <section className="relative w-full text-white min-h-[580px] lg:min-h-[640px] flex items-center py-12 lg:py-20 overflow-hidden">
+      <section id="hero" className="relative w-full text-white min-h-[580px] lg:min-h-[640px] flex items-center py-12 lg:py-20 overflow-hidden">
         {/* Background Panoramic Image */}
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat pointer-events-none scale-105 opacity-40"
@@ -378,7 +378,7 @@ export const ServicesIndexPage: React.FC<ServicesIndexPageProps> = ({ onNavigate
                     </button>
 
                     <p className="text-[10px] text-center text-[#c5c6ce] pt-1">
-                      The message will be prepared for WhatsApp at +55 41 99824-7700
+                      The message will be prepared for WhatsApp at +55 44 99106-5886
                     </p>
                   </form>
                 )}

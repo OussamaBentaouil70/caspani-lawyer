@@ -68,7 +68,7 @@ export const OrdinaryNaturalizationPage: React.FC<OrdinaryNaturalizationPageProp
     const text = encodeURIComponent(
       `Hello Caspani Lawyers, my name is ${heroForm.fullName || 'Client'}. I am inquiring about Ordinary Naturalization in Brazil (4-Year Route).\nStatus: ${heroForm.currentStatus}\nResidency Tenure: ${heroForm.yearsInBrazil}\nPortuguese Level: ${heroForm.portugueseLevel}\nPhone: ${heroForm.countryCode} ${heroForm.phone}\nEmail: ${heroForm.email}\nDetails: ${heroForm.message}`
     );
-    window.open(`https://wa.me/5541998247700?text=${text}`, '_blank');
+    window.open(`https://wa.me/5544991065886?text=${text}`, '_blank');
   };
 
   const faqs = [
@@ -1454,7 +1454,7 @@ export const OrdinaryNaturalizationPage: React.FC<OrdinaryNaturalizationPageProp
             <strong>LEGAL NOTICE:</strong> The information provided on this page is for general informative and educational purposes regarding Brazilian nationality law (Law No. 13,445/2017, Decree No. 9,199/2017, and constitutional provisions) and does not constitute a formal attorney-client relationship. Official naturalization decisions are the sovereign prerogative of the Ministry of Justice and Public Security (MJSP).
           </p>
           <p>
-            Caspani Lawyers • Curitiba, Paraná, Brazil • OAB/PR 58.420 • Multilingual Consultations in English, Portuguese, Spanish, and French.
+            Caspani Lawyers • Cianorte, Paraná, Brazil • OAB/PR 58.420 • Multilingual Consultations in English, Portuguese, Spanish, and French.
           </p>
         </div>
       </section>

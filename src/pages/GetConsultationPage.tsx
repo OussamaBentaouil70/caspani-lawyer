@@ -12,7 +12,6 @@ import {
   MessagesSquare,
   Languages,
   Video,
-  Mail,
   Phone,
   Clock
 } from 'lucide-react';
@@ -79,7 +78,7 @@ export const GetConsultationPage: React.FC<GetConsultationPageProps> = ({ onNavi
   return (
     <div className="w-full flex flex-col bg-[#f9f9fb]">
       {/* 1. HERO */}
-      <section className="relative w-full bg-[#0f1e36] text-white py-14 lg:py-20 overflow-hidden">
+      <section id="hero" className="relative w-full bg-[#0f1e36] text-white py-14 lg:py-20 overflow-hidden">
         <img
           src="/images/hero-rio.jpg"
           alt=""
@@ -126,7 +125,7 @@ export const GetConsultationPage: React.FC<GetConsultationPageProps> = ({ onNavi
       </section>
 
       {/* 2. WHAT TO EXPECT */}
-      <section className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
+      <section id="what-to-expect" className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7">
@@ -169,7 +168,7 @@ export const GetConsultationPage: React.FC<GetConsultationPageProps> = ({ onNavi
       </section>
 
       {/* 3. AREAS WE CAN ASSIST WITH */}
-      <section className="w-full bg-[#f3f3f5] py-16 lg:py-24 border-b border-[#e2e2e4]">
+      <section id="practice-areas" className="w-full bg-[#f3f3f5] py-16 lg:py-24 border-b border-[#e2e2e4]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#775a19] block mb-2">PRACTICE AREAS</span>
@@ -190,7 +189,7 @@ export const GetConsultationPage: React.FC<GetConsultationPageProps> = ({ onNavi
       </section>
 
       {/* 4. HOW TO SCHEDULE */}
-      <section className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
+      <section id="how-to-schedule" className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#775a19] block mb-2">STEP BY STEP</span>
@@ -245,28 +244,24 @@ export const GetConsultationPage: React.FC<GetConsultationPageProps> = ({ onNavi
                   You can also contact our office directly on WhatsApp to request consultation details.
                 </p>
                 <a
-                  href="https://wa.me/5541998247700"
+                  href="https://wa.me/5544991065886"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full bg-[#25D366] hover:bg-[#20ba59] text-white py-3 px-4 rounded-lg text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-xs transition-colors"
                 >
                   <WhatsAppIcon className="w-[18px] h-[18px]" />
-                  <span>WhatsApp: +55 (41) 99824-7700</span>
+                  <span>WhatsApp: +55 (44) 99106-5886</span>
                 </a>
               </div>
 
               <div className="bg-white rounded-xl p-6 border border-[#e2e2e4] shadow-xs space-y-2.5 text-xs text-[#44474d]">
                 <p className="flex items-center gap-2">
-                  <Mail className="w-4 h-4 text-[#775a19]" />
-                  <a href="mailto:contact@caspanilawyers.com" className="hover:text-[#775a19]">contact@caspanilawyers.com</a>
-                </p>
-                <p className="flex items-center gap-2">
                   <Phone className="w-4 h-4 text-[#775a19]" />
-                  <span>+55 (41) 99824-7700</span>
+                  <span>+55 (44) 99106-5886</span>
                 </p>
                 <p className="flex items-center gap-2">
                   <Clock className="w-4 h-4 text-[#775a19]" />
-                  <span>Mon – Fri: 09:00 – 18:00 (BRT / UTC-3)</span>
+                  <span>Available 24/24 • 7/7</span>
                 </p>
               </div>
             </div>
@@ -275,7 +270,7 @@ export const GetConsultationPage: React.FC<GetConsultationPageProps> = ({ onNavi
       </section>
 
       {/* 6. WHY CHOOSE */}
-      <section className="w-full bg-[#0f1e36] text-white py-16 lg:py-24">
+      <section id="why-choose-us" className="w-full bg-[#0f1e36] text-white py-16 lg:py-24">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <h2 className="font-serif text-3xl sm:text-4xl font-bold text-white mb-10">Why Choose Caspani Lawyers?</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5">
@@ -291,7 +286,7 @@ export const GetConsultationPage: React.FC<GetConsultationPageProps> = ({ onNavi
       </section>
 
       {/* 7. FAQ */}
-      <section className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
+      <section id="faq" className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <div className="text-center mb-10">
             <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#775a19] block mb-2">FAQ</span>
@@ -302,7 +297,7 @@ export const GetConsultationPage: React.FC<GetConsultationPageProps> = ({ onNavi
       </section>
 
       {/* 8. CLOSING CTA + DISCLAIMER */}
-      <section className="w-full bg-[#f3f3f5] py-16 lg:py-20">
+      <section id="lets-discuss" className="w-full bg-[#f3f3f5] py-16 lg:py-20">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#0f1e36] mb-4">Let's Discuss Your Legal Matter</h2>
           <p className="text-sm sm:text-base text-[#44474d] leading-relaxed mb-4">

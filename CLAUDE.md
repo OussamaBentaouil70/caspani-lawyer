@@ -268,11 +268,11 @@ When instructed to add a new page or modify an existing feature, follow these pr
    5. Verify that `document.title` and `meta[name="description"]` are updated in the component's `useEffect`.
 4. **WhatsApp Dispatch Integration**:
    - Every intake form must format a pre-filled WhatsApp message URL:
-     `https://wa.me/5541998247700?text=${encodedText}`
-   - Official phone number: `+55 (41) 99824-7700`.
+     `https://wa.me/5544991065886?text=${encodedText}`
+   - Official phone number: `+55 (44) 99106-5886`.
 5. **No Hallucinated Bar Numbers**:
    - Always reference the legitimate credential: **OAB/PR 58.420**.
-   - Firm location: Curitiba, Paraná, Brazil.
+   - Firm location: Cianorte, Paraná, Brazil.
 
 ---
 
@@ -280,6 +280,6 @@ When instructed to add a new page or modify an existing feature, follow these pr
 
 - **Law Firm**: Caspani Lawyers — Advocacia Internacional
 - **Bar License**: OAB/PR 58.420
-- **Headquarters**: Curitiba, PR, Brazil
-- **WhatsApp Concierge**: +55 41 99824-7700
+- **Headquarters**: Cianorte, PR, Brazil
+- **WhatsApp Concierge**: +55 44 99106-5886
 - **Consultation Format**: Video appointments (Google Meet / Zoom) conducted internationally in English, Portuguese, Spanish, and French.

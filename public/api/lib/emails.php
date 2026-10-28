@@ -13,8 +13,8 @@ const BRAND_NAVY = '#0f1e36';
 const BRAND_GOLD = '#775a19';
 const BRAND_GOLD_LIGHT = '#e9c176';
 const BRAND_TEXT = '#44474d';
-const FIRM_WHATSAPP = '5541998247700';
-const FIRM_WHATSAPP_DISPLAY = '+55 (41) 99824-7700';
+const FIRM_WHATSAPP = '5544991065886';
+const FIRM_WHATSAPP_DISPLAY = '+55 (44) 99106-5886';
 
 function e(?string $value): string
 {

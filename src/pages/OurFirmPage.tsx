@@ -82,7 +82,7 @@ export const OurFirmPage: React.FC<OurFirmPageProps> = ({ onNavigate }) => {
   return (
     <div className="w-full flex flex-col bg-[#f9f9fb]">
       {/* 1. HERO */}
-      <section className="relative w-full bg-[#0f1e36] text-white py-16 lg:py-24 overflow-hidden">
+      <section id="hero" className="relative w-full bg-[#0f1e36] text-white py-16 lg:py-24 overflow-hidden">
         <img
           src="/images/hero-rio.jpg"
           alt=""
@@ -115,7 +115,7 @@ export const OurFirmPage: React.FC<OurFirmPageProps> = ({ onNavigate }) => {
       </section>
 
       {/* 2. YOUR INTERNATIONAL LAW FIRM IN BRAZIL */}
-      <section className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
+      <section id="about" className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7 flex flex-col">
@@ -151,7 +151,7 @@ export const OurFirmPage: React.FC<OurFirmPageProps> = ({ onNavigate }) => {
                 />
                 <div className="absolute bottom-4 left-4 right-4 bg-[#0f1e36]/90 backdrop-blur-md text-white p-4 rounded-xl border border-[#c5a059]/30">
                   <span className="text-[10px] uppercase tracking-wider text-[#fed488] block">Caspani Lawyers</span>
-                  <span className="font-serif text-sm font-bold">Advocacia Internacional • Curitiba, Paraná</span>
+                  <span className="font-serif text-sm font-bold">Advocacia Internacional • Cianorte, Paraná, Brazil</span>
                 </div>
               </div>
             </div>
@@ -160,7 +160,7 @@ export const OurFirmPage: React.FC<OurFirmPageProps> = ({ onNavigate }) => {
       </section>
 
       {/* 3. MEET YOUR LAWYER */}
-      <section className="w-full bg-[#f3f3f5] py-16 lg:py-24 border-b border-[#e2e2e4]">
+      <section id="meet-your-lawyer" className="w-full bg-[#f3f3f5] py-16 lg:py-24 border-b border-[#e2e2e4]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-5 flex justify-center">
@@ -240,7 +240,7 @@ export const OurFirmPage: React.FC<OurFirmPageProps> = ({ onNavigate }) => {
             />
             <div className="absolute bottom-4 left-4 bg-[#0f1e36]/90 backdrop-blur-md text-white px-5 py-3 rounded-xl border border-[#c5a059]/30">
               <span className="text-[10px] uppercase tracking-wider text-[#fed488] block">Caspani Lawyers</span>
-              <span className="font-serif text-sm font-bold">Advocacia Internacional • Curitiba, Paraná</span>
+              <span className="font-serif text-sm font-bold">Advocacia Internacional • Cianorte, Paraná, Brazil</span>
             </div>
           </div>
 
@@ -249,7 +249,7 @@ export const OurFirmPage: React.FC<OurFirmPageProps> = ({ onNavigate }) => {
       </section>
 
       {/* 4. AREAS OF EXPERTISE */}
-      <section className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
+      <section id="areas-of-expertise" className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#775a19] block mb-2">PRACTICE AREAS</span>
@@ -281,7 +281,7 @@ export const OurFirmPage: React.FC<OurFirmPageProps> = ({ onNavigate }) => {
       </section>
 
       {/* 5. WHY CHOOSE CASPANI LAWYERS */}
-      <section className="w-full bg-[#0f1e36] text-white py-16 lg:py-24">
+      <section id="why-choose-us" className="w-full bg-[#0f1e36] text-white py-16 lg:py-24">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="max-w-3xl mb-12">
             <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#fed488] block mb-2">OUR COMMITMENT</span>
@@ -303,7 +303,7 @@ export const OurFirmPage: React.FC<OurFirmPageProps> = ({ onNavigate }) => {
       </section>
 
       {/* 6. HOW WE WORK */}
-      <section className="w-full bg-[#f9f9fb] py-16 lg:py-24 border-b border-[#e2e2e4]">
+      <section id="how-we-work" className="w-full bg-[#f9f9fb] py-16 lg:py-24 border-b border-[#e2e2e4]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#775a19] block mb-2">OUR PROCESS</span>
@@ -323,7 +323,7 @@ export const OurFirmPage: React.FC<OurFirmPageProps> = ({ onNavigate }) => {
       </section>
 
       {/* 7. FAQ */}
-      <section className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
+      <section id="faq" className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <div className="text-center mb-10">
             <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#775a19] block mb-2">FAQ</span>
@@ -352,7 +352,7 @@ export const OurFirmPage: React.FC<OurFirmPageProps> = ({ onNavigate }) => {
                 Book a Paid Legal Consultation
               </a>
               <a
-                href="https://wa.me/5541998247700"
+                href="https://wa.me/5544991065886"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white hover:bg-[#f3f3f5] text-[#0f1e36] px-6 py-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-[#c5c6ce] transition-colors inline-flex items-center gap-2"

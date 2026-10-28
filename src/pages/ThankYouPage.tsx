@@ -28,7 +28,7 @@ export const ThankYouPage: React.FC<ThankYouPageProps> = ({ onNavigate }) => {
   const firstName = request.name?.trim().split(/\s+/)[0];
 
   return (
-    <section className="relative w-full min-h-[calc(100vh-5rem)] flex items-center bg-[#0f1e36] text-white py-20 lg:py-28 overflow-hidden">
+    <section id="thank-you" className="relative w-full min-h-[calc(100vh-5rem)] flex items-center bg-[#0f1e36] text-white py-20 lg:py-28 overflow-hidden">
       <img
         src="/images/hero-rio.jpg"
         alt=""
@@ -68,7 +68,7 @@ export const ThankYouPage: React.FC<ThankYouPageProps> = ({ onNavigate }) => {
             <span>Back to Home</span>
           </button>
           <a
-            href="https://wa.me/5541998247700"
+            href="https://wa.me/5544991065886"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20ba59] text-white px-6 py-3.5 rounded-lg text-xs font-bold uppercase tracking-wider transition-colors shadow-md"

@@ -64,7 +64,7 @@ export const SubpageTemplate: React.FC<SubpageTemplateProps> = ({
       </div>
 
       {/* 2. HERO SECTION WITH EMBEDDED RESERVATION FORM */}
-      <section className="relative w-full bg-[#0f1e36] text-white py-12 lg:py-16 overflow-hidden">
+      <section id="hero" className="relative w-full bg-[#0f1e36] text-white py-12 lg:py-16 overflow-hidden">
         {/* Ambient atmospheric glows */}
         <div className="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-[#775a19]/20 blur-3xl pointer-events-none"></div>
         <div className="absolute bottom-0 right-1/4 w-[450px] h-[450px] rounded-full bg-[#e9c176]/10 blur-[100px] pointer-events-none"></div>
@@ -98,7 +98,7 @@ export const SubpageTemplate: React.FC<SubpageTemplateProps> = ({
                   <span>Book Legal Consultation</span>
                 </a>
                 <a
-                  href={`https://wa.me/5541998247700?text=${encodeURIComponent(
+                  href={`https://wa.me/5544991065886?text=${encodeURIComponent(
                     `Hello Caspani Lawyers, I am inquiring about ${subpage.title} in Brazil.`
                   )}`}
                   target="_blank"
@@ -156,7 +156,7 @@ export const SubpageTemplate: React.FC<SubpageTemplateProps> = ({
       </section>
 
       {/* 3. SUBPAGE CONTENT BODY */}
-      <section className="w-full py-16 bg-[#f9f9fb] border-b border-[#e2e2e4]">
+      <section id="content" className="w-full py-16 bg-[#f9f9fb] border-b border-[#e2e2e4]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             {/* Main Column (8 Cols) */}
@@ -383,7 +383,7 @@ export const SubpageTemplate: React.FC<SubpageTemplateProps> = ({
                   Direct personal oversight on all cross-border legal filings. We do not pass your case to junior paralegals.
                 </p>
                 <a
-                  href={`https://wa.me/5541998247700?text=${encodeURIComponent(
+                  href={`https://wa.me/5544991065886?text=${encodeURIComponent(
                     `Hello Attorney Erica Montarini, I would like direct counsel regarding ${subpage.title}.`
                   )}`}
                   target="_blank"
@@ -442,7 +442,7 @@ export const SubpageTemplate: React.FC<SubpageTemplateProps> = ({
                 </p>
                 <div className="text-[11px] font-mono text-[#fed488] flex items-center gap-1.5">
                   <ShieldCheck className="w-4 h-4 text-[#fed488]" />
-                  <span>Curitiba & Rio de Janeiro Chambers</span>
+                  <span>Cianorte, Paraná, Brazil</span>
                 </div>
               </div>
             </div>
@@ -451,7 +451,7 @@ export const SubpageTemplate: React.FC<SubpageTemplateProps> = ({
       </section>
 
       {/* 4. SECOND RESERVATION FORM (BEFORE THE FOOTER) */}
-      <section className="w-full bg-[#edeef0] py-16 border-t border-[#e2e2e4]">
+      <section id="consultation" className="w-full bg-[#edeef0] py-16 border-t border-[#e2e2e4]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <div className="inline-flex items-center gap-2 mb-2">

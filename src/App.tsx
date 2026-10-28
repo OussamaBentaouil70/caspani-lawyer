@@ -169,10 +169,10 @@ export default function App() {
 
         {/* Floating WhatsApp Quick Concierge */}
         <a
-          href="https://wa.me/5541998247700"
+          href="https://wa.me/5544991065886"
           target="_blank"
           rel="noopener noreferrer"
-          title="Chat directly on WhatsApp: +55 (41) 99824-7700"
+          title="Chat directly on WhatsApp: +55 (44) 99106-5886"
           className="group relative flex items-center gap-2 bg-[#25D366] hover:bg-[#20ba59] text-white py-3 px-4 rounded-full shadow-2xl hover:shadow-[0_10px_25px_rgba(37,211,102,0.4)] transition-all duration-300"
         >
           <WhatsAppIcon className="w-[24px] h-[24px]" />

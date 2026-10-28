@@ -28,7 +28,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
   return (
     <div className="w-full flex flex-col bg-[#f9f9fb]">
       {/* 1. HERO SECTION: SPLIT EDITORIAL LUXURY WITH INTEGRATED CONSULTATION FORM */}
-      <section className="relative w-full bg-[#0f1e36] text-white py-14 lg:py-20 overflow-hidden">
+      <section id="hero" className="relative w-full bg-[#0f1e36] text-white py-14 lg:py-20 overflow-hidden">
         <img
           src="/images/hero-rio.jpg"
           alt=""
@@ -69,7 +69,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                   <span>Book Your Legal Consultation</span>
                 </a>
                 <a
-                  href="https://wa.me/5541998247700"
+                  href="https://wa.me/5544991065886"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white px-5 py-3.5 rounded-lg text-xs font-bold uppercase tracking-wider border border-[#c5a059]/40 hover:border-[#c5a059] transition-all duration-200"
@@ -124,7 +124,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
       </section>
 
       {/* 2. SECTION 1: MEET YOUR INTERNATIONAL LAWYER (ERICA MONTARINI GASPANI) */}
-      <section className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
+      <section id="meet-your-lawyer" className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e2e4]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Text Column Left */}
@@ -784,7 +784,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                 Start Your Consultation Now
               </a>
               <a
-                href="https://wa.me/5541998247700"
+                href="https://wa.me/5544991065886"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white/20 hover:bg-white/30 text-white px-5 py-3 rounded-lg text-xs font-bold uppercase tracking-wider border border-[#c5a059]/40 transition-colors inline-flex items-center gap-2"
@@ -950,20 +950,13 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                 </p>
                 <div className="flex flex-wrap items-center gap-3">
                   <a
-                    href="https://wa.me/5541998247700"
+                    href="https://wa.me/5544991065886"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex-1 bg-[#25D366] hover:bg-[#20ba59] text-white py-2.5 px-4 rounded-lg text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-center gap-2 shadow-xs"
                   >
                     <WhatsAppIcon className="w-[18px] h-[18px]" />
-                    <span>WhatsApp: +55 (41) 99824-7700</span>
-                  </a>
-                  <a
-                    href="mailto:contact@caspanilawyers.com"
-                    className="bg-[#f3f3f5] hover:bg-[#edeef0] text-[#0f1e36] py-2.5 px-4 rounded-lg text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-center gap-1.5 border border-[#c5c6ce]"
-                  >
-                    <span className="material-symbols-outlined text-[18px]">email</span>
-                    <span>Email Dossier</span>
+                    <span>WhatsApp: +55 (44) 99106-5886</span>
                   </a>
                 </div>
               </div>

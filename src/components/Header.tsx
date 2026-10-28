@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { SERVICES_DATA, ServiceCategory } from '../data/servicesData';
+import { SERVICES_DATA, MENU_CATEGORIES } from '../data/servicesData';
 import { ChevronDown, ChevronRight, Menu, X, ArrowRight } from 'lucide-react';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
@@ -27,24 +27,7 @@ export const Header: React.FC<HeaderProps> = ({ currentRoute, onNavigate }) => {
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
-  // Ordered list of category slugs matching user's requested order
-  const orderedCategorySlugs = [
-    'real-estate',
-    'estate-planning',
-    'inheritance-probates',
-    'banking-money',
-    'recognition',
-    'litigation',
-    'debt-collection',
-    'brazil-immigration',
-    'brazilian-citizenship',
-    'paraguay-immigration',
-    'others'
-  ];
-
-  const categoriesSorted = orderedCategorySlugs
-    .map((slug) => SERVICES_DATA.find((c) => c.slug === slug))
-    .filter((c): c is ServiceCategory => Boolean(c));
+  const categoriesSorted = MENU_CATEGORIES;
 
   const activeCategory =
     SERVICES_DATA.find((c) => c.slug === activeCategorySlug) ||
@@ -245,7 +228,7 @@ export const Header: React.FC<HeaderProps> = ({ currentRoute, onNavigate }) => {
         {/* Right Action Buttons */}
         <div className="flex items-center gap-3">
           <a
-            href="https://wa.me/5541998247700"
+            href="https://wa.me/5544991065886"
             target="_blank"
             rel="noopener noreferrer"
             title="Chat directly with attorney on WhatsApp"
@@ -351,13 +334,13 @@ export const Header: React.FC<HeaderProps> = ({ currentRoute, onNavigate }) => {
 
           <div className="pt-2 flex flex-col gap-2">
             <a
-              href="https://wa.me/5541998247700"
+              href="https://wa.me/5544991065886"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full bg-[#25D366] text-white py-2.5 rounded-lg text-xs font-semibold uppercase tracking-wider text-center flex items-center justify-center gap-2"
             >
               <WhatsAppIcon className="w-[16px] h-[16px]" />
-              <span>WhatsApp: +55 (41) 99824-7700</span>
+              <span>WhatsApp: +55 (44) 99106-5886</span>
             </a>
           </div>
         </div>

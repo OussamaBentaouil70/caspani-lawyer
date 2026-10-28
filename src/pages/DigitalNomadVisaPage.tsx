@@ -63,7 +63,7 @@ export const DigitalNomadVisaPage: React.FC<DigitalNomadVisaPageProps> = ({ onNa
     const text = encodeURIComponent(
       `Hello Caspani Lawyers, my name is ${heroForm.fullName || 'Client'}. I am inquiring about the Brazil Digital Nomad Visa (VITEM XIV).\nPhone: ${heroForm.countryCode} ${heroForm.phone}\nEmail: ${heroForm.email}\nDetails: ${heroForm.message}`
     );
-    window.open(`https://wa.me/5541998247700?text=${text}`, '_blank');
+    window.open(`https://wa.me/5544991065886?text=${text}`, '_blank');
   };
 
   const faqs = [
@@ -205,7 +205,7 @@ export const DigitalNomadVisaPage: React.FC<DigitalNomadVisaPageProps> = ({ onNa
                   <ArrowRight className="w-4 h-4" />
                 </a>
                 <a
-                  href="https://wa.me/5541998247700"
+                  href="https://wa.me/5544991065886"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white px-6 py-3.5 rounded-lg text-xs sm:text-sm font-bold uppercase tracking-wider border border-white/30 transition-all duration-200"
