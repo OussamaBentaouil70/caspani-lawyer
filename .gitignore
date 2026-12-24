@@ -10,3 +10,7 @@ coverage/
 *.md
 # Hostinger upload package (contains .env with the mail password)
 /deploy
+# Cloudflare Pages: local secrets and wrangler cache
+.dev.vars
+!.dev.vars.example
+.wrangler

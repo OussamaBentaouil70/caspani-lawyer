@@ -103,7 +103,7 @@ export const ConsultationForm: React.FC<ConsultationFormProps> = ({
   }));
   const [defaultCountry] = useState(browserCountry);
 
-  // Hidden field that only spam bots fill in (checked by api/send.php)
+  // Hidden field that only spam bots fill in (checked by functions/api/contact.ts)
   const [website, setWebsite] = useState('');
   const [sending, setSending] = useState(false);
   const [error, setError] = useState('');
@@ -111,7 +111,7 @@ export const ConsultationForm: React.FC<ConsultationFormProps> = ({
   const matterServices = MATTERS.find((m) => m.title === formData.matter)?.services ?? [];
   const service = formData.subService ? `${formData.matter} — ${formData.subService}` : formData.matter;
 
-  /** Sends the request to api/send.php (admin notification + client thank-you email), then opens /thank-you */
+  /** Sends the request to /api/contact (firm notification + client thank-you email), then opens /thank-you */
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.phone || !isValidPhoneNumber(formData.phone)) {
@@ -121,7 +121,7 @@ export const ConsultationForm: React.FC<ConsultationFormProps> = ({
     setSending(true);
     setError('');
     try {
-      const response = await fetch('/api/send.php', {
+      const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
@@ -144,7 +144,7 @@ export const ConsultationForm: React.FC<ConsultationFormProps> = ({
         })
       });
       const result = await response.json().catch(() => null);
-      if (!response.ok || !result?.ok) {
+      if (!response.ok || !result?.success) {
         throw new Error(result?.error || 'We could not send your request. Please try again or contact us on WhatsApp.');
       }
       try {

@@ -17,10 +17,10 @@ export default defineConfig(() => {
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
-      // The consultation form posts to /api/send.php. Vite cannot run PHP, so during development
-      // run `npm run dev:php` (PHP's built-in server on port 8000) and these requests are forwarded to it.
+      // The consultation form posts to /api/contact (Cloudflare Pages Function in functions/).
+      // To test it locally: `npm run build`, then `npm run dev:forms` (wrangler on port 8788).
       proxy: {
-        '/api': 'http://localhost:8000',
+        '/api': { target: 'http://localhost:8788', changeOrigin: false },
       },
     },
   };

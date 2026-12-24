@@ -1,0 +1,8 @@
+# Copy to .dev.vars (git-ignored) to test the form locally with `npm run dev:forms`.
+# In production these are Secrets in Cloudflare: Pages project > Settings > Variables and Secrets.
+GMAIL_USER=weddingplannermarrakech09@gmail.com
+GMAIL_APP_PASSWORD=xxxx xxxx xxxx xxxx
+# Must be a verified "Send mail as" address in that Gmail account
+FROM_EMAIL=contact@brazil-visas.com
+# Inbox that receives the requests (the Gmail itself, not the routed address)
+ADMIN_EMAIL=weddingplannermarrakech09@gmail.com
